@@ -1,0 +1,18 @@
+# Silvestr ve vsi 🎆
+
+Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na PC: noc, sníh, pole za vsí a pyrotechnika.
+
+![Dýmovnice v noci na poli](dymovnice.jpg)
+
+## Co už funguje
+- Chození po zasněženém poli, dřep, stopy ve sněhu
+- **Petarda:** položíš ji, zapálíš zapalovačem zblízka a utečeš. Udělá důlek a rozhází sníh
+- **Ruce:** vyhrabeš díru a petardu do ní zahrabeš
+- **Bouchací kuličky:** čím víc se napřáhneš, tím spíš bouchnou
+- **Dýmovnice:** hustý dým, který stoupá a vítr ho táhne po poli
+- Úlomky padají do jam a další rána je rozfouká
+
+## Co chystáme
+- Hraní po síti (uvidíme se navzájem)
+- Další pyrotechnika: velká rána, rakety, římská svíce, kompakt
+- Půlnoční ohňostroj
