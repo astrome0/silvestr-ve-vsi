@@ -16,3 +16,11 @@ Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na
 - Hraní po síti (uvidíme se navzájem)
 - Další pyrotechnika: velká rána, rakety, římská svíce, kompakt
 - Půlnoční ohňostroj
+
+## Upozornění k logu
+
+Logo Claude na stránce je **vypůjčené** a patří společnosti Anthropic.
+Používám ho jen jako vtip a odkaz na to, že mi Claude pomáhal s hrou/webem.
+Stránka není seriózní, je to deník o naší cestě za hrou do Silvestru.
+S Anthropicem nijak nesouvisím a oni mě nijak nepodporují.
+Na logo se nevztahuje licence MIT.
