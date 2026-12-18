@@ -2,6 +2,8 @@
 
 Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na PC: noc, sníh, pole za vsí a pyrotechnika.
 
+![Rakety nad polem: zlatá palma a další raketa stoupá](raketa.jpg)
+
 ![Dýmovnice v noci na poli](dymovnice.jpg)
 
 ## Co už funguje
@@ -10,11 +12,12 @@ Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na
 - **Ruce:** vyhrabeš díru a petardu do ní zahrabeš
 - **Bouchací kuličky:** čím víc se napřáhneš, tím spíš bouchnou
 - **Dýmovnice:** hustý dým, který stoupá a vítr ho táhne po poli
+- **Rakety:** balíček 8 různých (pivoňka, zlatá vrba, palma, pískací kruh, praskání, třpyt…). Tyčku zapíchneš do sněhu, zapálíš a nahoře to rozkvete. Výbuch nasvítí sníh a ránu slyšíš až po záblesku
 - Úlomky padají do jam a další rána je rozfouká
 
 ## Co chystáme
 - Hraní po síti (uvidíme se navzájem)
-- Další pyrotechnika: velká rána, rakety, římská svíce, kompakt
+- Další pyrotechnika: velká rána, římská svíce, kompakt
 - Půlnoční ohňostroj
 
 ## Upozornění k logu
