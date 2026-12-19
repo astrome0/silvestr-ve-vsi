@@ -2,6 +2,8 @@
 
 Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na PC: noc, sníh, pole za vsí a pyrotechnika.
 
+![Pepova dílna: ponk se sklenicemi přísad, obaly a posuvníky na prach a knot](dilna.jpg)
+
 ![Pepův stánek s pyrotechnikou na kraji pole u lesa](obchod.jpg)
 
 ![Hořící petarda v ruce a zápalná šňůra na sněhu](petarda-v-ruce.jpg)
@@ -25,6 +27,9 @@ Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na
 - **Pepův stánek:** na pultu slabší věci, ty silnější má schované v dodávce. Všechno je psané jeho rukopisem
 - **Peníze:** obálka od babičky, odměny za dobré rány a vracení lahví
 - **Výhled do dálky:** z kopce vidíš světla až k obzoru
+- **Nové petardy:** velká rána, žába (skáče a bouchá pořád dokola), pískací (ječí a kličkuje po sněhu), dvojka (druhá bouchne ve vzduchu) a dělobuch. Všechny jsou pod jednou ikonou
+- **Pepova dílna:** na jeho ponku si namícháš vlastní petardu: obal, barvu, přísady na barevné jiskry, prach a knot. Víc prachu je větší rána, ale může prsknout nebo chytit hned
+- **Lepivá petarda:** hodíš ji po kámošovi a přilepí se mu na ruku
 
 ## Co chystáme
 - Hra na mini PC, ať můžeme hrát kdykoliv
