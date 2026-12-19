@@ -2,6 +2,8 @@
 
 Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na PC: noc, sníh, pole za vsí a pyrotechnika.
 
+![Pepův stánek s pyrotechnikou na kraji pole u lesa](obchod.jpg)
+
 ![Hořící petarda v ruce a zápalná šňůra na sněhu](petarda-v-ruce.jpg)
 
 ![Rakety nad polem: zlatá palma a další raketa stoupá](raketa.jpg)
@@ -17,12 +19,16 @@ Naše vlastní 3D hra na Silvestra 2026. Hraje se v prohlížeči na mobilu i na
 - **Rakety:** balíček 8 různých (pivoňka, zlatá vrba, palma, pískací kruh, praskání, třpyt…). Tyčku zapíchneš do sněhu, zapálíš a nahoře to rozkvete. Výbuch nasvítí sníh a ránu slyšíš až po záblesku
 - Úlomky padají do jam a další rána je rozfouká
 - **Hraní po síti** až pro 6 lidí: vidíme se navzájem a všem se všechno ukáže stejně, i každý drobek hlíny
-- **Zápalná šňůra:** napojíš na ni petardy, dýmovnice i rakety a plamen je odpálí jednu po druhé
+- **Zápalná šňůra:** klepneš na jednu věc, pak na další a spojí se. Plamen je pak odpálí jednu po druhé
 - **Horký brambor:** hořící petardu vezmeš do ruky a hodíš ji po kámošovi. Když ji držíš moc dlouho, bouchne ti v ruce a máš černou ruku. A černou hlavu, kterou vidí všichni kromě tebe
+- **Kompakt:** krabice, kterou držíš oběma rukama. Vystřelí 25 ran vysoko nad pole
+- **Pepův stánek:** na pultu slabší věci, ty silnější má schované v dodávce. Všechno je psané jeho rukopisem
+- **Peníze:** obálka od babičky, odměny za dobré rány a vracení lahví
+- **Výhled do dálky:** z kopce vidíš světla až k obzoru
 
 ## Co chystáme
 - Hra na mini PC, ať můžeme hrát kdykoliv
-- Další pyrotechnika: velká rána, římská svíce, kompakt
+- Víc druhů od každé pyrotechniky v Pepově obchodě
 - Půlnoční ohňostroj
 
 ## Upozornění k logu
